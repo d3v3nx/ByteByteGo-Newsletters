@@ -2,8 +2,8 @@
 # 📚 ByteByteGo Newsletter Archive
 
 [![Auto-Update](https://github.com/d3v3nx/ByteByteGo-Newsletters/actions/workflows/daily_update.yml/badge.svg)](https://github.com/d3v3nx/ByteByteGo-Newsletters/actions/workflows/daily_update.yml)
-![Episode Count](https://img.shields.io/badge/Episodes-230-blue)
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-11-13-green)
+![Episode Count](https://img.shields.io/badge/Episodes-232-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-11-23-green)
 
 > **Note:** This is an unofficial automated archive to help developers find episodes easily. All content belongs to [ByteByteGo](https://blog.bytebytego.com/).
 
@@ -14,6 +14,8 @@
 
 | Episode | Title | Read |
 | :---: | :--- | :---: |
+| **EP234** | [EP234: Docker vs Kubernetes](https://blog.bytebytego.com/p/ep234-docker-vs-kubernetes) | [🔗](https://blog.bytebytego.com/p/ep234-docker-vs-kubernetes) |
+| **EP233** | [EP233: Kubernetes Explained for Busy Engineers](https://blog.bytebytego.com/p/ep233-kubernetes-explained-for-busy) | [🔗](https://blog.bytebytego.com/p/ep233-kubernetes-explained-for-busy) |
 | **EP232** | [EP232: 6 Frequently Used Orchestration Frameworks in an AI system](https://blog.bytebytego.com/p/ep232-6-frequently-used-orchestration) | [🔗](https://blog.bytebytego.com/p/ep232-6-frequently-used-orchestration) |
 | **EP231** | [EP231: AI Terms You Need to Know](https://blog.bytebytego.com/p/ep231-ai-terms-you-need-to-know) | [🔗](https://blog.bytebytego.com/p/ep231-ai-terms-you-need-to-know) |
 | **EP230** | [EP230: RAG vs Agentic RAG](https://blog.bytebytego.com/p/ep230-rag-vs-agentic-rag) | [🔗](https://blog.bytebytego.com/p/ep230-rag-vs-agentic-rag) |
@@ -484,6 +486,8 @@
 | EP230 | [EP230: RAG vs Agentic RAG](https://blog.bytebytego.com/p/ep230-rag-vs-agentic-rag) | [👉](https://blog.bytebytego.com/p/ep230-rag-vs-agentic-rag) |
 | EP231 | [EP231: AI Terms You Need to Know](https://blog.bytebytego.com/p/ep231-ai-terms-you-need-to-know) | [👉](https://blog.bytebytego.com/p/ep231-ai-terms-you-need-to-know) |
 | EP232 | [EP232: 6 Frequently Used Orchestration Frameworks in an AI system](https://blog.bytebytego.com/p/ep232-6-frequently-used-orchestration) | [👉](https://blog.bytebytego.com/p/ep232-6-frequently-used-orchestration) |
+| EP233 | [EP233: Kubernetes Explained for Busy Engineers](https://blog.bytebytego.com/p/ep233-kubernetes-explained-for-busy) | [👉](https://blog.bytebytego.com/p/ep233-kubernetes-explained-for-busy) |
+| EP234 | [EP234: Docker vs Kubernetes](https://blog.bytebytego.com/p/ep234-docker-vs-kubernetes) | [👉](https://blog.bytebytego.com/p/ep234-docker-vs-kubernetes) |
 
 </details>
 
